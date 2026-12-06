@@ -4,6 +4,7 @@
 
 ## Services
 
+* [GMapsScraper AI](https://gmapsscraper.io/) – Google Maps business lead scraper (Chrome, API, MCP). Open source: https://github.com/gmapsscraper/gmapsscraper.
 * [JamAPI](http://www.jamapi.xyz/) – Parse web pages using CSS query selectors.
 * [wrapAPI](https://wrapapi.com/) – Build an API on top of any website.
 * [TwitRSS.me](https://twitrss.me) – Get your twitter user feed as RSS.
